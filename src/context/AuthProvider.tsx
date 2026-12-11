@@ -38,6 +38,7 @@ export const AuthProvider = ({ children }: AuthProviderProps) => {
   const { error } = await supabase.auth.signUp({ email, password, options: { 
     data: {
         username: username.trim(),
+        full_name: username.trim(),
       },
     },
   })
