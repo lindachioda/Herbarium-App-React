@@ -17,7 +17,7 @@ const HomeWrapper = styled.main`
       rgba(30, 20, 12, 0.15),
       rgba(30, 20, 12, 0.15)
     ),
-    url("/images/wood.jpg");
+    url("images/wood.jpg");
 
   background-size: cover;
   background-position: center center;
@@ -63,7 +63,7 @@ const BookCover = styled.section`
     rgba(0, 0, 0, 0.10) 22%,
     transparent 40%
   ),
-  url("/images/book-cover.jpg");
+  url("images/book-cover.jpg");
 
   background-size: cover;
   background-position: center;
@@ -99,7 +99,7 @@ const BookCover = styled.section`
        rgba(0, 0, 0, 0.10) 52%,
           transparent 40%
      ),
-    url("/images/book-cover.jpg");
+    url("images/book-cover.jpg");
 
     background-size: cover;
     background-position: center;

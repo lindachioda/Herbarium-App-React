@@ -14,7 +14,7 @@ export const plantsData: Plant[] = [
     floweringPeriod: "Luglio – Settembre",
     properties:
       "Conosciuta fin dall'antichità nella tradizione erboristica europea. Il suo nome è legato a una lunga storia di usi popolari e curiosità botaniche.",
-    image: "/images/artemisias.png",
+    image: "images/artemisias.png",
     user_id: null,
   },
   {
@@ -29,7 +29,7 @@ export const plantsData: Plant[] = [
     floweringPeriod: "Marzo – Maggio",
     properties:
       "Molto utilizzato nella cucina mediterranea. È una pianta mellifera e le sue foglie contengono oli essenziali aromatici.",
-    image: "/images/rosmarino.png",
+    image: "images/rosmarino.png",
     user_id: null,
   },
   {
@@ -44,7 +44,7 @@ export const plantsData: Plant[] = [
     floweringPeriod: "Maggio – Luglio",
     properties:
       "Coltivata da secoli come pianta aromatica e ornamentale. È apprezzata in cucina e attira numerosi insetti impollinatori.",
-    image: "/images/salvia.png",
+    image: "images/salvia.png",
     user_id: null,
   },
   {
@@ -59,7 +59,7 @@ export const plantsData: Plant[] = [
     floweringPeriod: "Giugno – Settembre",
     properties:
       "Le foglie sono utilizzate in cucina, nelle bevande e nella tradizione aromatica. Si diffonde facilmente attraverso i suoi rizomi.",
-    image: "/images/menta.png",
+    image: "images/menta.png",
     user_id: null,
   },
   {
@@ -74,7 +74,7 @@ export const plantsData: Plant[] = [
     floweringPeriod: "Aprile – Luglio",
     properties:
       "Molto apprezzato come erba aromatica in cucina. I suoi fiori sono una preziosa fonte di nettare per api e altri insetti.",
-    image: "/images/timo.png",
+    image: "images/timo.png",
     user_id: null,
   },
   {
@@ -89,7 +89,7 @@ export const plantsData: Plant[] = [
     floweringPeriod: "Maggio – Settembre",
     properties:
       "I capolini essiccati sono tradizionalmente utilizzati per preparare infusi. È una delle piante più conosciute nella tradizione erboristica europea.",
-    image: "/images/camomilla.png",
+    image: "images/camomilla.png",
     user_id: null,
   },
   {
@@ -104,7 +104,7 @@ export const plantsData: Plant[] = [
     floweringPeriod: "Maggio – Luglio",
     properties:
       "I cinorrodi sono tradizionalmente utilizzati in preparazioni alimentari. La rosa canina è inoltre importante per la biodiversità e la fauna selvatica.",
-    image: "/images/rosa.png",
+    image: "images/rosa.png",
     user_id: null,
   },
   {
@@ -119,7 +119,7 @@ export const plantsData: Plant[] = [
     floweringPeriod: "Maggio – Giugno",
     properties:
       "I fiori sono tradizionalmente impiegati in sciroppi e preparazioni alimentari. Le bacche devono essere correttamente cotte prima del consumo.",
-    image: "/images/sambuco.png",
+    image: "images/sambuco.png",
     user_id: null,
   },
   {
@@ -134,7 +134,7 @@ export const plantsData: Plant[] = [
     floweringPeriod: "Giugno – Agosto",
     properties:
       "Storicamente conosciuto come erba di San Giovanni. È una pianta dalla lunga tradizione erboristica, ma può interagire con numerosi farmaci.",
-    image: "/images/iperico.png",
+    image: "images/iperico.png",
     user_id: null,
   },
   {
@@ -149,7 +149,7 @@ export const plantsData: Plant[] = [
     floweringPeriod: "Febbraio – Aprile",
     properties:
       "È una delle prime piante a fiorire alla fine dell'inverno. Il suo nome deriva dal latino primus, in riferimento alla fioritura precoce.",
-    image: "/images/primula.png",
+    image: "images/primula.png",
     user_id: null,
   },
   {
@@ -164,7 +164,7 @@ export const plantsData: Plant[] = [
     floweringPeriod: "Giugno – Agosto",
     properties:
       "Alcune varietà sono coltivate per uso alimentare. I suoi fiori sono ricchi di nettare e attirano numerosi impollinatori.",
-    image: "/images/cardo.png",
+    image: "images/cardo.png",
     user_id: null,
   },
   {
@@ -179,7 +179,7 @@ export const plantsData: Plant[] = [
     floweringPeriod: "Giugno – Agosto",
     properties:
       "Coltivata fin dall'antichità come pianta ornamentale e aromatica. Contiene sostanze che possono provocare irritazioni e fotosensibilizzazione cutanea.",
-    image: "/images/ruta.png",
+    image: "images/ruta.png",
     user_id: null,
   },
   {
@@ -195,7 +195,7 @@ export const plantsData: Plant[] = [
     floweringPeriod: "Giugno – Agosto",
     properties:
       "Pianta storicamente importante nella storia della botanica e della farmacopea. Tutte le sue parti sono altamente tossiche, in particolare le bacche: non deve essere ingerita né utilizzata autonomamente.",
-    image: "/images/belladonna.png",
+    image: "images/belladonna.png",
     user_id: null,
   },
   {
@@ -210,7 +210,7 @@ export const plantsData: Plant[] = [
     floweringPeriod: "Giugno – Settembre",
     properties:
       "Conosciuta anche come erba limoncina, è apprezzata per il suo aroma delicato e viene tradizionalmente utilizzata nella preparazione di infusi.",
-    image: "/images/melissa.png",
+    image: "images/melissa.png",
     user_id: null,
   },
   {
@@ -225,7 +225,7 @@ export const plantsData: Plant[] = [
     floweringPeriod: "Giugno – Agosto",
     properties:
       "Molto apprezzata per il suo profumo, viene utilizzata in profumeria, cosmetica e nella preparazione di sacchetti aromatici.",
-    image: "/images/lavanda.png",
+    image: "images/lavanda.png",
     user_id: null,
   },
   {
@@ -240,7 +240,7 @@ export const plantsData: Plant[] = [
     floweringPeriod: "Giugno – Luglio",
     properties:
       "Una delle erbe aromatiche più utilizzate nella cucina mediterranea. Le foglie sono ricche di vitamina C e altri nutrienti.",
-    image: "/images/prezzemolo.png",
+    image: "images/prezzemolo.png",
     user_id: null,
   },
   {
@@ -255,7 +255,7 @@ export const plantsData: Plant[] = [
     floweringPeriod: "Maggio – Settembre",
     properties:
       "Tradizionalmente conosciuta nella cultura erboristica per il contenuto di mucillagini. È anche utilizzata in alcune preparazioni alimentari.",
-    image: "/images/malva.png",
+    image: "images/malva.png",
     user_id: null,
   },
   {
@@ -270,7 +270,7 @@ export const plantsData: Plant[] = [
     floweringPeriod: "Marzo – Ottobre",
     properties:
       "Conosciuto anche come dente di leone, è importante per gli insetti impollinatori. Le foglie giovani sono tradizionalmente utilizzate in cucina.",
-    image: "/images/tarassaco.png",
+    image: "images/tarassaco.png",
     user_id: null,
   },
   {
@@ -285,7 +285,7 @@ export const plantsData: Plant[] = [
     floweringPeriod: "Giugno – Ottobre",
     properties:
       "Le foglie sono utilizzate in numerose tradizioni gastronomiche. La radice tostata è stata storicamente impiegata come alternativa al caffè.",
-    image: "/images/cicoria.png",
+    image: "images/cicoria.png",
     user_id: null,
   },
   {
@@ -300,7 +300,7 @@ export const plantsData: Plant[] = [
     floweringPeriod: "Giugno – Settembre",
     properties:
       "Le foglie, dopo un'adeguata cottura, sono utilizzate in cucina. È una pianta importante anche per numerose specie di insetti, tra cui alcune farfalle.",
-    image: "/images/ortica.png",
+    image: "images/ortica.png",
     user_id: null,
   },
 ];

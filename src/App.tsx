@@ -20,7 +20,7 @@ function App() {
     <ThemeProvider theme={theme}>
       <GlobalStyle />
 
-      <BrowserRouter>
+      <BrowserRouter basename="/Herbarium-App-React">
         <AuthProvider>
 
           <Navbar />

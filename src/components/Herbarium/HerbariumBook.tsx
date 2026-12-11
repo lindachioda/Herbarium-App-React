@@ -34,7 +34,7 @@ const BookStage = styled.main`
       rgba(25, 43, 34, 0.18),
       rgba(25, 43, 34, 0.18)
     ),
-    url("/images/wood.jpg");
+    url("images/wood.jpg");
 
   background-size: cover;
   background-position: center;
