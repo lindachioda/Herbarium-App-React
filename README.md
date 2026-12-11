@@ -1,11 +1,11 @@
 
 ## 🌎 Live Demo
 
-Explore ☽ HERBARIUM here! :
-[**☽ HERBARIUM – Live Application**](https://lindachioda.github.io/Herbarium-App-React/)
+Explore 🌿 HERBARIUM 🌿 here! :
+[** HERBARIUM – Live Application**](https://lindachioda.github.io/Herbarium-App-React/)
 
 
-# 🌿 ☽ HERBARIUM 🌿
+# 🌿 HERBARIUM 🌿
 
 ### Your personal digital botanical library 🌟
 
