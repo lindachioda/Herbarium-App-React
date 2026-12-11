@@ -149,8 +149,8 @@ const CoverContent = styled.div`
   z-index: 1;
 
   @media (max-width:500px) {
-    padding-top: 30px;
-    padding-bottom: 30px;
+    padding-top: 35px;
+    padding-bottom: 35px;
   }
 `;
 
@@ -216,7 +216,7 @@ const BotanicalDecoration = styled.div`
   flex-direction: column;
   align-items: center;
   gap: 12px;
-  margin-left: 20px;
+  margin-left: 18px;
 
   color: ${theme.colors.gold};
 
@@ -243,7 +243,7 @@ const Ornament = styled.div`
   color: ${theme.colors.gold};
   font-size: 17px;
   font-weight: 600;
-  margin-left: 20px;
+  margin-left: 18px;
 
   &::before,
   &::after {
