@@ -2,7 +2,7 @@
 ## 🌎 Live Demo
 
 Explore 🌿 HERBARIUM 🌿 here! :
-[** HERBARIUM – Live Application**](https://lindachioda.github.io/Herbarium-App-React/)
+[** HERBARIUM – Live Application **](https://lindachioda.github.io/Herbarium-App-React/)
 
 
 # 🌿 HERBARIUM 🌿
