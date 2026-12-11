@@ -13,7 +13,10 @@ const PlantImagePage = ({ plant, pageNumber}: PlantImagePageProps) => {
         <PageLabel>Herbarium · Botanical plate</PageLabel>
 
         <PlantImageWrapper>
-          <img src={plant.image} alt={`Illustrazione botanica ${plant.name}`}/>
+          <img src={plant.image} 
+               alt={`Illustrazione botanica ${plant.name}`}
+               loading="lazy"
+               decoding="async"/>
         </PlantImageWrapper>
 
         <PlantName>{plant.name}</PlantName>
