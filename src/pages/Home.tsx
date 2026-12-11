@@ -29,8 +29,11 @@ const HomeWrapper = styled.main`
   justify-content: center;
 
   padding: 5px 20px 15px;
+  
   position: relative;
   overflow: hidden;
+
+
 `;
 
 //cover libro
@@ -53,6 +56,7 @@ const BookCover = styled.section`
   align-items: center;
 
   padding: 35px;
+
 
   //immagine texture cover
   background:
@@ -143,12 +147,17 @@ const CoverContent = styled.div`
 
   position: relative;
   z-index: 1;
+
+  @media (max-width:500px) {
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
 `;
 
 const CollectionLabel = styled.span`
   font-size: 11px;
   font-weight: 600;
-  margin-left: 28px;
+  margin-left: 20px;
 
   letter-spacing: 4px;
   color: ${theme.colors.gold};
@@ -165,7 +174,7 @@ const Title = styled.h1`
   font-size: clamp(25px, 8vw, 30px);
   font-weight: 400;
   letter-spacing: 7px;
-  margin-left: 25px;
+  margin-left: 18px;
 
   display: flex;
   align-items: center;
@@ -192,7 +201,7 @@ const Subtitle = styled.p`
   font-style: italic;
   
   font-size: 15px;
-  margin-left: 28px;
+  margin-left: 20px;
 
   color: ${theme.colors.parchment};
   letter-spacing: 1px;
@@ -207,7 +216,7 @@ const BotanicalDecoration = styled.div`
   flex-direction: column;
   align-items: center;
   gap: 12px;
-  margin-left: 28px;
+  margin-left: 20px;
 
   color: ${theme.colors.gold};
 
@@ -234,7 +243,7 @@ const Ornament = styled.div`
   color: ${theme.colors.gold};
   font-size: 17px;
   font-weight: 600;
-  margin-left: 28px;
+  margin-left: 20px;
 
   &::before,
   &::after {
@@ -257,7 +266,7 @@ const OpenButton = styled(Link)`
   gap: 12px;
 
   padding: 15px 25px;
-  margin-left: 28px;
+  margin-left: 20px;
 
   @media (max-width: 800px) {
     padding: 15px 10px;
@@ -286,7 +295,7 @@ const Volume = styled.span`
   font-size: 10px;
   font-weight: 600;
   letter-spacing: 3px;
-  margin-left: 28px;
+  margin-left: 20px;
 
   @media (max-width: 800px) {
     font-size: 8px;

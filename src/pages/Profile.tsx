@@ -23,6 +23,7 @@ const ProfileWrapper = styled.main`
   padding: 90px 5% 50px;
 
   display: flex;
+  align-items: center;
   flex-direction: column;
   justify-content: center;
 
@@ -91,7 +92,8 @@ const MainTitle = styled.h1`
 `;
 
 const Description = styled.p`
-  margin: 8px 0 0;
+  margin-top: 10px;
+  margin-bottom:10px;
   color: #e0d4bd;
   font-family: Georgia, serif;
   font-size: 14px;
@@ -312,6 +314,7 @@ const CounterDescription = styled.p`
 const CollectionActions = styled.div`
   display: flex;
   flex-wrap: wrap;
+  
   gap: 12px;
   margin-top: auto;
   padding-top: 25px;
@@ -336,6 +339,8 @@ const ActionLink = styled(Link)`
   &:hover {
     background: #49634b;
   }
+
+ max-width:300px;
 `;
 
 const PrimaryLink = styled(ActionLink)`
