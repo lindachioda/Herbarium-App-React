@@ -1,11 +1,10 @@
 
 ## 🌎 Live Demo
 
-Explore ☽ HERBARIUM here! :
-[**☽ HERBARIUM – Live Application**](https://lindachioda.github.io/Herbarium-App-React/)
+Explore 🌿 HERBARIUM 🌿 here! : [**HERBARIUM – Live Application**](https://lindachioda.github.io/Herbarium-App-React/)
 
 
-# 🌿 ☽ HERBARIUM 🌿
+# 🌿 HERBARIUM 🌿
 
 ### Your personal digital botanical library 🌟
 
@@ -15,7 +14,7 @@ Users can add their own plants, upload images, write descriptions, and organize 
 
 Inspired by traditional botanical encyclopedias and vintage herbarium books, the interface combines natural colors, parchment textures, and an interactive book layout.
 
-The project aims to bring the charm of traditional botanical collections into a modern digital experience.
+The project, optimized for desktop and mobile viewing experiences, aims to bring the charm of traditional botanical collections into a modern digital experience.
 
 ## ✨ Features
 
