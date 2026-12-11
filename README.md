@@ -1,11 +1,11 @@
 
 ## 🌐 Live Demo
 
-Explore ☽ HERBARIUM ☾ here! :
-[**☽ HERBARIUM ☾ – Live Application**](https://lindachioda.github.io/Herbarium-App-React/)
+Explore ☽ HERBARIUM here! :
+[**☽ HERBARIUM – Live Application**](https://lindachioda.github.io/Herbarium-App-React/)
 
 
-# 🌿 ☽ HERBARIUM ☾ 🌿
+# 🌿 ☽ HERBARIUM 🌿
 
 ### Your personal digital botanical library 🌟
 
@@ -30,15 +30,13 @@ The project aims to bring the charm of traditional botanical collections into a 
 
 ## 🛠️ Technologies Used
 
-| Technology | Purpose |
-|---|---|
-| React | User interface and component-based architecture |
-| TypeScript | Static typing and improved code reliability |
-| Vite | Development environment and build tool |
-| Styled Components | Component-based styling |
-| Supabase | Authentication, database, and image storage |
-| OpenPageFlip | Interactive digital book experience |
-| React Icons | Interface icons |
+- **React** –  User interface and component-based architecture |
+- **Typescript** –  Static typing and improved code reliability |
+- **Vite** –  Development environment and build tool |
+- **Styled Components** –  Component-based styling |
+- **Supabase** –  Authentication, database, and image storage |
+- **OpenPageFlip** –  Interactive digital book experience |
+- **React Icons** –  Interface icons |
 
 
 **Built with 🌱 and curiosity.**
