@@ -1,75 +1,44 @@
-# React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 🌐 Live Demo
 
-Currently, two official plugins are available:
+Explore ☽ HERBARIUM ☾ here! :
+[**☽ HERBARIUM ☾ – Live Application**](https://lindachioda.github.io/Herbarium-App-React/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## React Compiler
+# 🌿 ☽ HERBARIUM ☾ 🌿
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Your personal digital botanical library 🌟
 
-## Expanding the ESLint configuration
+Herbarium is a digital botanical encyclopedia where users can create an account, build and manage their own personal plant collection, and explore botanical information through an interactive book-inspired interface.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Users can add their own plants, upload images, write descriptions, and organize their personal herbarium in a beautifully designed digital space.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Inspired by traditional botanical encyclopedias and vintage herbarium books, the interface combines natural colors, parchment textures, and an interactive book layout.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+The project aims to bring the charm of traditional botanical collections into a modern digital experience.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## ✨ Features
 
-```
+- **User Authentication** – Register and log in to create your personal account.
+- **Personal Herbarium** – Manage your own collection of plants.
+- **Add New Plants** – Create custom plant entries with botanical information and descriptions.
+- **Image Upload** – Upload images directly from your device.
+- **Plant Management** – Add and remove plants from your personal collection.
+- **Botanical Information** – Explore plant names, scientific names, families, habitats, flowering periods, and properties.
+- **Interactive Book Interface** – Browse your collection through a digital flipbook.
+- **Responsive Design** – Enjoy the experience on desktop and mobile devices.
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+## 🛠️ Technologies Used
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+| Technology | Purpose |
+|---|---|
+| React | User interface and component-based architecture |
+| TypeScript | Static typing and improved code reliability |
+| Vite | Development environment and build tool |
+| Styled Components | Component-based styling |
+| Supabase | Authentication, database, and image storage |
+| OpenPageFlip | Interactive digital book experience |
+| React Icons | Interface icons |
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
 
-```
+**Built with 🌱 and curiosity.**
