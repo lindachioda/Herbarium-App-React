@@ -4,6 +4,7 @@ import { GiFern } from "react-icons/gi";
 //theme:
 import theme from "../styles/theme";
 import { useAuth } from "../context/useAuth";
+import useTitle from "../use.Title";
 
 //CREO COMPONENTI COPERTINA:
 
@@ -310,6 +311,9 @@ const Volume = styled.span`
 
 
 const Home = () => {
+
+  useTitle("Home")
+
   const { user } = useAuth();
 
   const username =

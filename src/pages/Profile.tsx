@@ -14,6 +14,7 @@ import { GiFern } from "react-icons/gi";
 import { useAuth } from "../context/useAuth";
 import { supabase } from "../services/supabase";
 import { plantsData } from "../services/plantsData";
+import useTitle from "../use.Title";
 
 /* MAIN */
 
@@ -408,6 +409,9 @@ const FooterText = styled.p`
 
 
 const Profile = () => {
+
+  useTitle("Account")
+
   const { user, loading, signOut } = useAuth();
   const navigate = useNavigate();
 

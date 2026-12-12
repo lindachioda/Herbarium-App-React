@@ -14,6 +14,7 @@ import { useAuth } from "../../context/useAuth";
 import type { Plant } from "../../types/Plant";
 import { supabase } from "../../services/supabase";
 import { plantsData } from "../../services/plantsData";
+import useTitle from "../../use.Title";
 
 // Container generale
 const BookStage = styled.main`
@@ -150,6 +151,9 @@ const useMobile = () => {
 
 
 const HerbariumBook = () => {
+
+  useTitle("Plants")
+
   const book = useRef<Book>(null);
   const navigate = useNavigate();
   //mobile

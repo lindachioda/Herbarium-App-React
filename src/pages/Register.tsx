@@ -4,6 +4,7 @@ import styled from "styled-components";
 import { Link, useNavigate } from "react-router-dom";
 import { GiFern } from "react-icons/gi";
 import { useAuth } from "../context/useAuth";
+import useTitle from "../use.Title";
 
 
 const RegisterWrapper = styled.main`
@@ -281,6 +282,9 @@ const LoginLink = styled(Link)`
 
 //states
 const Register = () => {
+
+  useTitle("Sign Up")
+
   const { signUp } = useAuth()
   const navigate = useNavigate()
 

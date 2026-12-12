@@ -4,6 +4,7 @@ import styled from "styled-components";
 import { GiFern } from "react-icons/gi";
 import { supabase } from "../services/supabase";
 import { useAuth } from "../context/useAuth";
+import useTitle from "../use.Title";
 
 
 //STILI!!!!!
@@ -343,6 +344,9 @@ const RequiredNote = styled.p`
 
 
 const AddPlant = () => {
+
+  useTitle("Add Plant")
+
   const { user } = useAuth();
 
   const [image, setImage] = useState<File | null>(null);

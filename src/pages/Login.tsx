@@ -4,6 +4,7 @@ import styled from "styled-components";
 import { Link, useNavigate } from "react-router-dom";
 import { GiFern } from "react-icons/gi";
 import { useAuth } from "../context/useAuth";
+import useTitle from "../use.Title";
 
 
 
@@ -240,6 +241,9 @@ const LoginLink = styled(Link)`
 
 
 const Login = () => {
+
+  useTitle("Log In")
+
   const { signIn } = useAuth();
   const navigate = useNavigate();
 
